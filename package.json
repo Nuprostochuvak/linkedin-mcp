@@ -1,0 +1,23 @@
+{
+  "name": "linkedin-mcp",
+  "version": "0.3.0",
+  "description": "MCP server that publishes to your own LinkedIn profile (official API, self-serve) and to dev.to, plus a doctor that shows what your LinkedIn app can really do.",
+  "license": "MIT",
+  "repository": "github:Nuprostochuvak/linkedin-mcp",
+  "type": "module",
+  "bin": { "linkedin-mcp": "src/index.js" },
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "login": "node src/cli.js login",
+    "whoami": "node src/cli.js whoami",
+    "check": "node src/cli.js check",
+    "install-claude": "node src/install-claude.js",
+    "post": "node src/cli.js post"
+  },
+  "engines": { "node": ">=18.17" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "zod": "^3.23.8"
+  }
+}
