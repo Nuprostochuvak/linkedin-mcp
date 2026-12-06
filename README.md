@@ -1,5 +1,7 @@
 # linkedin-mcp
 
+![What LinkedIn's self-serve API really allows](assets/cover.png)
+
 An MCP server that lets Claude (or any MCP client) publish to **your own** LinkedIn profile through the **official API**, plus publish articles to **dev.to**.
 
 No scraping, no cookies, no browser automation. And an honest answer to the question every LinkedIn integration hits sooner or later: *what does the API actually let a self-serve app do?*
