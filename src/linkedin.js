@@ -165,6 +165,6 @@ export async function doctor({ post } = {}) {
   } else {
     out.note = "Pass any post link as 'post' to also probe the read endpoints (comments, reactions, metadata).";
   }
-  out.knownLimits = "Self-serve apps (Share on LinkedIn) can create and delete your own posts. Writing comments, replies and reactions returned 403 partnerApi* in our tests (Dec 2026), as did all read endpoints.";
+  out.knownLimits = "Self-serve apps (Share on LinkedIn) can create and delete your own posts. Writing comments, replies and reactions returned 403 partnerApi* in our tests (Dec 2026), as did reading comments and social metadata. Reading reactions on a post returned 200.";
   return out;
 }

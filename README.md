@@ -16,7 +16,9 @@ Tested live in December 2026 with a self-serve app (**Share on LinkedIn** + **Si
 | Comment on a post | `POST /rest/socialActions/{urn}/comments` | ❌ 403 `partnerApiSocialActions.CREATE` |
 | Reply to a comment | same, with `parentComment` | ❌ 403 |
 | Like / react | `POST /rest/reactions` | ❌ 403 `partnerApiReactions` |
-| Read comments | `GET /rest/socialActions/{urn}/comments` | ❌ 403 `partnerApiSocialActions` |
+| Read comments | `GET /rest/socialActions/{urn}/comments` | ❌ 403 `partnerApiSocialActions.GET_ALL` |
+| Read reactions on a post | `GET /rest/reactions/(entity:{urn})?q=entity` | ✅ works (returns member URNs, not names) |
+| Read post metadata (counts) | `GET /rest/socialMetadata/{urn}` | ❌ 403 `partnerApiSocialMetadata.GET` |
 | Read the feed, search people/posts | — | ❌ no public API |
 | Post analytics | Community Management API | ❌ needs partner approval |
 
